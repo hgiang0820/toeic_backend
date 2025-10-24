@@ -1,0 +1,34 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+toeic_writing_api/env/
+
+# Logs
+*.log
+logs/
+
+# Dotenv & secrets
+*.env
+*.env.*
+*firebase*adminsdk*.json
+*service-account*.json
+
+# Misc
+*.bak
+*.tmp
